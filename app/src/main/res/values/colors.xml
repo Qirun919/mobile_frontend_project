@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_base">#0B0F1A</color>
+    <color name="bg_surface">#151B2E</color>
+    <color name="bg_surface_elevated">#1C2438</color>
+    <color name="bg_input">#1A2235</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A7B0C0</color>
+    <color name="text_muted">#6B7385</color>
+
+    <!-- Platform-inspired accents -->
+    <color name="steam_blue">#66C0F4</color>
+    <color name="ps5_blue">#0070D1</color>
+    <color name="xbox_green">#107C10</color>
+
+    <!-- Semantic -->
+    <color name="accent_price">#22C55E</color>
+    <color name="accent_disabled">#3A3F4B</color>
+</resources>
